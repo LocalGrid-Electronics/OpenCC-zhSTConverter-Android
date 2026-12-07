@@ -31,7 +31,7 @@
     <string name="show_toast">Show success Toast</string>
     <string name="use_custom_toast">Use AppOwn Toast (Overlay)</string>
 
-    <string name="project_address">Project: https://github.com/qimuan7/opencc-zhstcvt</string>
+    <string name="project_address">Project: github.com/LocalGrid-Electronics/OpenCC-zhSTConverter-Android</string>
 
     <string name="toast_no_permission">Overlay permission not granted</string>
     <string name="toast_ball_enabled">Floating ball enabled</string>

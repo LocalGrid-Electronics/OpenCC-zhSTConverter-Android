@@ -31,7 +31,7 @@
     <string name="show_toast">显示转换成功提示 (Toast)</string>
     <string name="use_custom_toast">使用自绘 Toast 提示 (悬浮窗)</string>
 
-    <string name="project_address">项目地址: https://github.com/qimuan7/opencc-zhstcvt</string>
+    <string name="project_address">项目地址: github.com/LocalGrid-Electronics/OpenCC-zhSTConverter-Android</string>
 
     <string name="toast_no_permission">未获取显示在应用上权限</string>
     <string name="toast_ball_enabled">悬浮球已开启</string>
