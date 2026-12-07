@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">簡繁轉換</string>
+    <string name="qs_tile_label">簡繁轉換</string>
+    <string name="process_text_label">簡繁轉換</string>
+
+    <string name="manual_conversion">手動轉換</string>
+    <string name="input_text">輸入文字</string>
+    <string name="output_text">轉換結果</string>
+    <string name="simplified">簡體</string>
+    <string name="traditional">繁體</string>
+    <string name="swap">交換</string>
+    <string name="convert_btn">轉 換</string>
+
+    <string name="settings">設定</string>
+    <string name="s2t_scheme">OpenCC 預設轉換方案</string>
+    <string name="scheme_s2t">簡 → 繁 (通用)</string>
+    <string name="scheme_s2tw">簡 → 繁 (台灣字形)</string>
+    <string name="scheme_s2hk">簡 → 繁 (香港字形)</string>
+    <string name="scheme_t2s">繁 → 簡</string>
+    <string name="app_language">應用程式語言</string>
+    <string name="lang_auto">自動</string>
+    <string name="lang_zh_cn">简体中文</string>
+    <string name="lang_zh_tw">繁體 (台灣)</string>
+    <string name="lang_zh_hk">繁體 (香港)</string>
+
+    <string name="overlay_settings">懸浮轉換</string>
+    <string name="enable_overlay_ball">開啟懸浮球</string>
+    <string name="ball_alpha">懸浮球透明度</string>
+    <string name="panel_alpha">懸浮窗透明度</string>
+    <string name="confirm">確認</string>
+    <string name="show_toast">轉換成功提示 (Toast)</string>
+    <string name="use_custom_toast">使用自繪嘅 Toast 提示 (懸浮窗)</string>
+
+    <string name="project_address">項目地址: https://github.com/qimuan7/opencc-zhstcvt</string>
+
+    <string name="toast_no_permission">未取得顯示係應用上層嘅權限</string>
+    <string name="toast_ball_enabled">懸浮球已啟用</string>
+    <string name="toast_copied">已複製並關閉</string>
+    <string name="overlay_notification_title">簡繁轉換懸浮球運行中</string>
+
+    <string name="panel_title">簡繁轉換</string>
+    <string name="copy_and_close">轉換並複製</string>
+</resources>

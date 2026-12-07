@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">STConverter</string>
+    <string name="qs_tile_label">STConverter</string>
+    <string name="process_text_label">Convert Chinese</string>
+
+    <string name="manual_conversion">Manual Conversion</string>
+    <string name="input_text">Input Text</string>
+    <string name="output_text">Result</string>
+    <string name="simplified">Simplified</string>
+    <string name="traditional">Traditional</string>
+    <string name="swap">Swap</string>
+    <string name="convert_btn">Convert</string>
+
+    <string name="settings">Settings</string>
+    <string name="s2t_scheme">Default S2T Scheme</string>
+    <string name="scheme_s2t">S to T (General)</string>
+    <string name="scheme_s2tw">S to T (Taiwan)</string>
+    <string name="scheme_s2hk">S to T (Hong Kong)</string>
+    <string name="scheme_t2s">T to S</string>
+    <string name="app_language">App Language</string>
+    <string name="lang_auto">Auto</string>
+    <string name="lang_zh_cn">简体中文</string>
+    <string name="lang_zh_tw">繁體(台灣)</string>
+    <string name="lang_zh_hk">粵語(香港)</string>
+
+    <string name="overlay_settings">Overlay Settings</string>
+    <string name="enable_overlay_ball">Enable Floating Ball</string>
+    <string name="ball_alpha">Ball Opacity</string>
+    <string name="panel_alpha">Panel Opacity</string>
+    <string name="confirm">Confirm</string>
+    <string name="show_toast">Show success Toast</string>
+    <string name="use_custom_toast">Use AppOwn Toast (Overlay)</string>
+
+    <string name="project_address">Project: https://github.com/qimuan7/opencc-zhstcvt</string>
+
+    <string name="toast_no_permission">Overlay permission not granted</string>
+    <string name="toast_ball_enabled">Floating ball enabled</string>
+    <string name="toast_copied">Converted and Copied</string>
+    <string name="overlay_notification_title">Floating ball is running</string>
+
+    <string name="panel_title">Converter</string>
+    <string name="copy_and_close">Convert and Copy</string>
+</resources>
