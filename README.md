@@ -6,6 +6,8 @@
 
 > 此倉庫所含所有內容遵循 Apache2.0
 
+若需查看簡體中文 README: [[點擊]](https://github.com/LocalGrid-Electronics/OpenCC-zhSTConverter-Android/blob/1/images-readmes/README_zhCN.md)
+
 ### 功能:
 
 1. 在支援 AOSP 長按文字選單的應用中, 可以在選單選擇 "簡繁互換", 將目前選中文字複製到剪切板, 需要您自行貼上或取代原文
